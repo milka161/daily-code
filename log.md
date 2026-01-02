@@ -8,3 +8,4 @@
 2025-12-30 15:55 - fix a small bug (slicing)
 2025-12-31 16:00 - learning notes (search)
 2025-12-31 18:58 - polish (search)
+2026-01-02 16:45 - tiny tweak (errors)
