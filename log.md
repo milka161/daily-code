@@ -10,3 +10,4 @@
 2025-12-31 18:58 - polish (search)
 2026-01-02 16:45 - tiny tweak (errors)
 2026-01-02 17:43 - polish (math)
+2026-01-03 11:35 - read and test (loops)
