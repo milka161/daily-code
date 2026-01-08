@@ -14,3 +14,4 @@
 2026-01-03 13:42 - polish (regex)
 2026-01-08 12:05 - keep the streak going (search)
 2026-01-08 12:41 - a bit of cleanup (lists)
+2026-01-08 14:02 - polish (classes)
