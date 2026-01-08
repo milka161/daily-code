@@ -20,3 +20,4 @@
 2026-01-08 14:36 - a bit of cleanup (recursion)
 2026-01-08 15:38 - small exercise (strings)
 2026-01-08 16:53 - small exercise (regex)
+2026-01-08 17:39 - small exercise (sorting)
