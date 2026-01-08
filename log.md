@@ -17,3 +17,4 @@
 2026-01-08 14:02 - polish (classes)
 2026-01-08 14:21 - notes (classes)
 2026-01-08 14:30 - polish (sets)
+2026-01-08 14:36 - a bit of cleanup (recursion)
