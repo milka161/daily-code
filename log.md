@@ -25,3 +25,4 @@
 2026-01-08 18:19 - small exercise (search)
 2026-01-09 17:29 - play around (errors)
 2026-01-09 17:52 - fix a small bug (slicing)
+2026-01-09 20:46 - tiny tweak (classes)
