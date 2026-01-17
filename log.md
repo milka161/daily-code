@@ -27,3 +27,4 @@
 2026-01-09 17:52 - fix a small bug (slicing)
 2026-01-09 20:46 - tiny tweak (classes)
 2026-01-16 14:24 - daily practice (errors)
+2026-01-17 15:31 - learning notes (functions)
