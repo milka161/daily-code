@@ -28,3 +28,4 @@
 2026-01-09 20:46 - tiny tweak (classes)
 2026-01-16 14:24 - daily practice (errors)
 2026-01-17 15:31 - learning notes (functions)
+2026-01-18 20:31 - daily practice (classes)
