@@ -33,3 +33,4 @@
 2026-01-19 17:31 - play around (regex)
 2026-01-19 18:41 - tiny tweak (sorting)
 2026-01-19 19:07 - polish (errors)
+2026-01-19 20:49 - fix typo (lists)
