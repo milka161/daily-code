@@ -30,3 +30,4 @@
 2026-01-17 15:31 - learning notes (functions)
 2026-01-18 20:31 - daily practice (classes)
 2026-01-18 20:38 - fix typo (strings)
+2026-01-19 17:31 - play around (regex)
