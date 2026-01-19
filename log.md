@@ -41,3 +41,4 @@
 2026-01-19 22:38 - try something new (errors)
 2026-01-19 22:55 - refactor a little (slicing)
 2026-01-19 23:39 - try something new (functions)
+2026-01-19 23:45 - play around (lists)
