@@ -42,3 +42,4 @@
 2026-01-19 22:55 - refactor a little (slicing)
 2026-01-19 23:39 - try something new (functions)
 2026-01-19 23:45 - play around (lists)
+2026-01-20 14:53 - daily practice (regex)
