@@ -45,3 +45,4 @@
 2026-01-20 14:53 - daily practice (regex)
 2026-01-20 17:22 - tiny tweak (files)
 2026-01-21 15:15 - refactor a little (dicts)
+2026-01-21 16:10 - refactor a little (recursion)
