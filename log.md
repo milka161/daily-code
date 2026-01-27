@@ -47,3 +47,4 @@
 2026-01-21 15:15 - refactor a little (dicts)
 2026-01-21 16:10 - refactor a little (recursion)
 2026-01-21 17:46 - add an example (slicing)
+2026-01-27 14:53 - fix a small bug (errors)
