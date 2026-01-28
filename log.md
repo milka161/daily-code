@@ -57,3 +57,4 @@
 2026-01-28 20:10 - add an example (errors)
 2026-01-28 20:12 - play around (recursion)
 2026-01-28 20:13 - add an example (regex)
+2026-01-28 20:39 - learning notes (slicing)
