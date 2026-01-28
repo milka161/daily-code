@@ -51,3 +51,4 @@
 2026-01-27 15:21 - small exercise (dicts)
 2026-01-27 17:19 - notes (regex)
 2026-01-28 15:49 - add an example (sets)
+2026-01-28 17:19 - refactor a little (sets)
