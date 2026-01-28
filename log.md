@@ -52,3 +52,4 @@
 2026-01-27 17:19 - notes (regex)
 2026-01-28 15:49 - add an example (sets)
 2026-01-28 17:19 - refactor a little (sets)
+2026-01-28 18:14 - refactor a little (classes)
