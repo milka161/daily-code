@@ -55,3 +55,4 @@
 2026-01-28 18:14 - refactor a little (classes)
 2026-01-28 19:42 - fix typo (recursion)
 2026-01-28 20:10 - add an example (errors)
+2026-01-28 20:12 - play around (recursion)
