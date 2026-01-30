@@ -58,3 +58,4 @@
 2026-01-28 20:12 - play around (recursion)
 2026-01-28 20:13 - add an example (regex)
 2026-01-28 20:39 - learning notes (slicing)
+2026-01-30 13:45 - fix a small bug (sorting)
