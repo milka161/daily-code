@@ -64,3 +64,4 @@
 2026-01-30 15:58 - keep the streak going (loops)
 2026-02-02 13:30 - read and test (search)
 2026-02-02 13:53 - play around (functions)
+2026-02-02 15:31 - notes (recursion)
