@@ -66,3 +66,4 @@
 2026-02-02 13:53 - play around (functions)
 2026-02-02 15:31 - notes (recursion)
 2026-02-02 15:56 - refactor a little (sets)
+2026-02-02 16:17 - try something new (files)
