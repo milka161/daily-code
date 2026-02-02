@@ -68,3 +68,4 @@
 2026-02-02 15:56 - refactor a little (sets)
 2026-02-02 16:17 - try something new (files)
 2026-02-02 16:36 - small exercise (dicts)
+2026-02-02 16:53 - notes (errors)
