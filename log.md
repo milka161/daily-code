@@ -74,3 +74,4 @@
 2026-02-03 17:43 - refactor a little (recursion)
 2026-02-03 19:14 - play around (errors)
 2026-02-04 14:11 - fix typo (loops)
+2026-02-04 14:32 - play around (sets)
