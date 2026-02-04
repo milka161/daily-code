@@ -75,3 +75,4 @@
 2026-02-03 19:14 - play around (errors)
 2026-02-04 14:11 - fix typo (loops)
 2026-02-04 14:32 - play around (sets)
+2026-02-04 14:57 - play around (lists)
