@@ -96,3 +96,4 @@
 2026-02-07 14:29 - small exercise (dicts)
 2026-02-07 17:26 - keep the streak going (classes)
 2026-02-07 18:14 - play around (regex)
+2026-02-07 18:35 - a bit of cleanup (lists)
