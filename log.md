@@ -99,3 +99,4 @@
 2026-02-07 18:35 - a bit of cleanup (lists)
 2026-02-08 10:00 - try something new (classes)
 2026-02-08 11:25 - learning notes (loops)
+2026-02-08 11:38 - a bit of cleanup (errors)
