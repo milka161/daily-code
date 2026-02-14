@@ -106,3 +106,4 @@
 2026-02-08 12:08 - fix typo (dicts)
 2026-02-08 12:41 - keep the streak going (lists)
 2026-02-12 15:34 - try something new (regex)
+2026-02-14 18:55 - daily practice (files)
