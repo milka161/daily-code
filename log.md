@@ -110,3 +110,4 @@
 2026-02-15 12:20 - read and test (loops)
 2026-02-15 12:57 - learning notes (recursion)
 2026-02-15 13:18 - polish (files)
+2026-02-16 15:33 - refactor a little (loops)
