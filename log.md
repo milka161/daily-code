@@ -116,3 +116,4 @@
 2026-02-18 13:43 - read and test (recursion)
 2026-02-18 15:07 - learning notes (loops)
 2026-02-18 16:14 - notes (dicts)
+2026-02-18 17:01 - play around (loops)
