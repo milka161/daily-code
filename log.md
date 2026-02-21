@@ -121,3 +121,4 @@
 2026-02-19 15:28 - a bit of cleanup (strings)
 2026-02-20 17:29 - a bit of cleanup (regex)
 2026-02-20 19:01 - try something new (sorting)
+2026-02-21 12:07 - tiny tweak (math)
