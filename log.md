@@ -124,3 +124,4 @@
 2026-02-21 12:07 - tiny tweak (math)
 2026-02-21 13:02 - read and test (loops)
 2026-02-21 13:06 - tiny tweak (lists)
+2026-02-21 14:47 - notes (loops)
