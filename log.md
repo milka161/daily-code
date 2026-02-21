@@ -123,3 +123,4 @@
 2026-02-20 19:01 - try something new (sorting)
 2026-02-21 12:07 - tiny tweak (math)
 2026-02-21 13:02 - read and test (loops)
+2026-02-21 13:06 - tiny tweak (lists)
