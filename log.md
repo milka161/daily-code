@@ -126,3 +126,4 @@
 2026-02-21 13:06 - tiny tweak (lists)
 2026-02-21 14:47 - notes (loops)
 2026-02-21 15:46 - daily practice (errors)
+2026-02-22 12:47 - a bit of cleanup (regex)
