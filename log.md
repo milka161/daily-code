@@ -133,3 +133,4 @@
 2026-02-25 16:33 - daily practice (math)
 2026-02-25 17:02 - fix typo (files)
 2026-02-27 17:05 - polish (recursion)
+2026-02-28 14:53 - polish (functions)
