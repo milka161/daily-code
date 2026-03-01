@@ -137,3 +137,4 @@
 2026-02-28 15:16 - notes (recursion)
 2026-02-28 16:53 - tiny tweak (search)
 2026-02-28 17:33 - keep the streak going (lists)
+2026-03-01 15:52 - small exercise (search)
