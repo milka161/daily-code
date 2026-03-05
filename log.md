@@ -141,3 +141,4 @@
 2026-03-02 15:02 - daily practice (search)
 2026-03-03 16:55 - fix typo (loops)
 2026-03-04 17:09 - try something new (regex)
+2026-03-05 10:36 - fix a small bug (recursion)
