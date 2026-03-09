@@ -147,3 +147,4 @@
 2026-03-08 13:13 - fix a small bug (loops)
 2026-03-08 13:19 - small exercise (strings)
 2026-03-08 14:16 - small exercise (sorting)
+2026-03-09 12:20 - fix typo (regex)
