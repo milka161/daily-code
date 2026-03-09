@@ -151,3 +151,4 @@
 2026-03-09 12:27 - add an example (math)
 2026-03-09 14:52 - fix a small bug (strings)
 2026-03-09 15:05 - learning notes (strings)
+2026-03-09 16:18 - fix a small bug (files)
