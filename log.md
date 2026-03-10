@@ -153,3 +153,4 @@
 2026-03-09 15:05 - learning notes (strings)
 2026-03-09 16:18 - fix a small bug (files)
 2026-03-10 12:53 - small exercise (lists)
+2026-03-10 13:17 - add an example (files)
