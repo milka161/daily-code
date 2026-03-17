@@ -159,3 +159,4 @@
 2026-03-17 14:04 - small exercise (sets)
 2026-03-17 15:24 - small exercise (strings)
 2026-03-17 15:38 - a bit of cleanup (lists)
+2026-03-17 16:33 - fix a small bug (dicts)
