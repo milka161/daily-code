@@ -157,3 +157,4 @@
 2026-03-10 14:02 - notes (files)
 2026-03-13 12:49 - tiny tweak (loops)
 2026-03-17 14:04 - small exercise (sets)
+2026-03-17 15:24 - small exercise (strings)
