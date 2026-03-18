@@ -164,3 +164,4 @@
 2026-03-17 18:56 - fix typo (strings)
 2026-03-18 17:48 - add an example (errors)
 2026-03-18 18:54 - a bit of cleanup (errors)
+2026-03-18 20:10 - add an example (recursion)
