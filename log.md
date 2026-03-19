@@ -173,3 +173,4 @@
 2026-03-19 18:50 - fix a small bug (errors)
 2026-03-19 19:34 - fix a small bug (dicts)
 2026-03-19 20:05 - try something new (regex)
+2026-03-19 20:14 - small exercise (slicing)
