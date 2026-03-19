@@ -166,3 +166,4 @@
 2026-03-18 18:54 - a bit of cleanup (errors)
 2026-03-18 20:10 - add an example (recursion)
 2026-03-19 15:07 - learning notes (loops)
+2026-03-19 16:56 - refactor a little (recursion)
