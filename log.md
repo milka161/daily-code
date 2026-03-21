@@ -175,3 +175,4 @@
 2026-03-19 20:05 - try something new (regex)
 2026-03-19 20:14 - small exercise (slicing)
 2026-03-21 15:28 - polish (slicing)
+2026-03-21 17:54 - play around (sets)
