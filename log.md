@@ -179,3 +179,4 @@
 2026-03-22 18:22 - tiny tweak (search)
 2026-03-23 15:26 - notes (files)
 2026-03-23 16:35 - small exercise (sets)
+2026-03-23 16:42 - polish (math)
