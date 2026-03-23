@@ -182,3 +182,4 @@
 2026-03-23 16:42 - polish (math)
 2026-03-23 17:02 - refactor a little (loops)
 2026-03-23 17:28 - small exercise (slicing)
+2026-03-23 18:01 - notes (recursion)
