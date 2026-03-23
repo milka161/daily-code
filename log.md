@@ -186,3 +186,4 @@
 2026-03-23 18:27 - learning notes (sorting)
 2026-03-23 18:43 - fix typo (sets)
 2026-03-23 19:14 - tiny tweak (lists)
+2026-03-23 21:14 - daily practice (slicing)
