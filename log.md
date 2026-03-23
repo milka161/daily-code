@@ -185,3 +185,4 @@
 2026-03-23 18:01 - notes (recursion)
 2026-03-23 18:27 - learning notes (sorting)
 2026-03-23 18:43 - fix typo (sets)
+2026-03-23 19:14 - tiny tweak (lists)
