@@ -199,3 +199,4 @@
 2026-04-04 19:51 - daily practice (dicts)
 2026-04-06 14:52 - notes (loops)
 2026-04-06 17:13 - play around (dicts)
+2026-04-06 17:26 - a bit of cleanup (lists)
