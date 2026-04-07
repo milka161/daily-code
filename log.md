@@ -202,3 +202,4 @@
 2026-04-06 17:26 - a bit of cleanup (lists)
 2026-04-06 17:55 - play around (errors)
 2026-04-06 18:49 - add an example (dicts)
+2026-04-07 18:47 - fix typo (lists)
