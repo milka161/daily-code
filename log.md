@@ -210,3 +210,4 @@
 2026-04-09 11:37 - learning notes (slicing)
 2026-04-10 17:56 - notes (sorting)
 2026-04-10 19:39 - a bit of cleanup (errors)
+2026-04-10 20:49 - try something new (lists)
