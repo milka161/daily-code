@@ -213,3 +213,4 @@
 2026-04-10 20:49 - try something new (lists)
 2026-04-10 22:07 - tiny tweak (lists)
 2026-04-10 22:09 - polish (math)
+2026-04-10 22:51 - polish (functions)
