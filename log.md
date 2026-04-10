@@ -212,3 +212,4 @@
 2026-04-10 19:39 - a bit of cleanup (errors)
 2026-04-10 20:49 - try something new (lists)
 2026-04-10 22:07 - tiny tweak (lists)
+2026-04-10 22:09 - polish (math)
