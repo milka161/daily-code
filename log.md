@@ -224,3 +224,4 @@
 2026-04-15 10:59 - polish (files)
 2026-04-15 12:57 - a bit of cleanup (regex)
 2026-04-16 10:43 - notes (strings)
+2026-04-16 11:01 - small exercise (recursion)
