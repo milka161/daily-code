@@ -229,3 +229,4 @@
 2026-04-16 11:53 - small exercise (files)
 2026-04-16 11:57 - add an example (sets)
 2026-04-16 14:15 - fix a small bug (sets)
+2026-04-16 14:36 - try something new (regex)
