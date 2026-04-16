@@ -226,3 +226,4 @@
 2026-04-16 10:43 - notes (strings)
 2026-04-16 11:01 - small exercise (recursion)
 2026-04-16 11:48 - read and test (math)
+2026-04-16 11:53 - small exercise (files)
