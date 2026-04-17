@@ -233,3 +233,4 @@
 2026-04-16 14:50 - fix typo (recursion)
 2026-04-16 16:10 - fix typo (sorting)
 2026-04-16 16:42 - polish (classes)
+2026-04-17 17:16 - try something new (functions)
