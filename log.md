@@ -237,3 +237,4 @@
 2026-04-17 18:32 - tiny tweak (regex)
 2026-04-18 17:06 - refactor a little (loops)
 2026-04-18 17:16 - tiny tweak (files)
+2026-04-18 18:33 - fix typo (search)
