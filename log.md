@@ -245,3 +245,4 @@
 2026-04-19 19:22 - notes (slicing)
 2026-04-19 19:50 - a bit of cleanup (errors)
 2026-04-20 13:56 - add an example (strings)
+2026-04-23 15:15 - tiny tweak (dicts)
