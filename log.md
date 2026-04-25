@@ -247,3 +247,4 @@
 2026-04-20 13:56 - add an example (strings)
 2026-04-23 15:15 - tiny tweak (dicts)
 2026-04-23 17:32 - polish (recursion)
+2026-04-25 12:37 - notes (slicing)
