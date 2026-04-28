@@ -249,3 +249,4 @@
 2026-04-23 17:32 - polish (recursion)
 2026-04-25 12:37 - notes (slicing)
 2026-04-27 14:37 - play around (dicts)
+2026-04-28 11:02 - play around (functions)
