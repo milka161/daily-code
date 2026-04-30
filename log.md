@@ -257,3 +257,4 @@
 2026-04-30 13:39 - learning notes (functions)
 2026-04-30 14:08 - add an example (dicts)
 2026-04-30 15:03 - polish (search)
+2026-04-30 15:04 - fix a small bug (errors)
