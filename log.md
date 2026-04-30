@@ -254,3 +254,4 @@
 2026-04-29 19:17 - fix typo (sorting)
 2026-04-30 13:01 - fix typo (search)
 2026-04-30 13:21 - read and test (math)
+2026-04-30 13:39 - learning notes (functions)
