@@ -268,3 +268,4 @@
 2026-04-30 20:36 - add an example (slicing)
 2026-04-30 20:38 - add an example (slicing)
 2026-04-30 20:48 - try something new (errors)
+2026-04-30 21:37 - play around (sets)
