@@ -255,3 +255,4 @@
 2026-04-30 13:01 - fix typo (search)
 2026-04-30 13:21 - read and test (math)
 2026-04-30 13:39 - learning notes (functions)
+2026-04-30 14:08 - add an example (dicts)
