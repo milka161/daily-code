@@ -271,3 +271,4 @@
 2026-04-30 21:37 - play around (sets)
 2026-05-01 11:17 - read and test (lists)
 2026-05-01 11:26 - refactor a little (files)
+2026-05-01 13:00 - read and test (regex)
