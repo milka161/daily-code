@@ -274,3 +274,4 @@
 2026-05-01 13:00 - read and test (regex)
 2026-05-07 17:45 - read and test (sorting)
 2026-05-07 18:12 - play around (sets)
+2026-05-07 19:42 - learning notes (math)
