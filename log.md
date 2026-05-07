@@ -272,3 +272,4 @@
 2026-05-01 11:17 - read and test (lists)
 2026-05-01 11:26 - refactor a little (files)
 2026-05-01 13:00 - read and test (regex)
+2026-05-07 17:45 - read and test (sorting)
