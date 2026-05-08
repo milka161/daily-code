@@ -276,3 +276,4 @@
 2026-05-07 18:12 - play around (sets)
 2026-05-07 19:42 - learning notes (math)
 2026-05-08 09:38 - play around (errors)
+2026-05-08 12:38 - play around (classes)
