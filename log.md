@@ -281,3 +281,4 @@
 2026-05-10 11:06 - fix typo (functions)
 2026-05-10 12:32 - a bit of cleanup (dicts)
 2026-05-10 13:52 - try something new (math)
+2026-05-10 14:14 - play around (regex)
