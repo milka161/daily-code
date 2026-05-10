@@ -279,3 +279,4 @@
 2026-05-08 12:38 - play around (classes)
 2026-05-08 13:49 - daily practice (lists)
 2026-05-10 11:06 - fix typo (functions)
+2026-05-10 12:32 - a bit of cleanup (dicts)
