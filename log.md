@@ -291,3 +291,4 @@
 2026-05-12 18:15 - add an example (classes)
 2026-05-12 18:37 - add an example (files)
 2026-05-12 18:59 - read and test (classes)
+2026-05-12 19:45 - polish (search)
