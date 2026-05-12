@@ -287,3 +287,4 @@
 2026-05-12 17:13 - a bit of cleanup (functions)
 2026-05-12 17:30 - read and test (sets)
 2026-05-12 17:35 - add an example (search)
+2026-05-12 17:37 - learning notes (search)
