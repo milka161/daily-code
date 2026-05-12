@@ -297,3 +297,4 @@
 2026-05-12 21:58 - learning notes (errors)
 2026-05-12 22:22 - read and test (classes)
 2026-05-12 23:01 - a bit of cleanup (functions)
+2026-05-12 23:29 - learning notes (functions)
