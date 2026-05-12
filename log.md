@@ -294,3 +294,4 @@
 2026-05-12 19:45 - polish (search)
 2026-05-12 20:49 - try something new (strings)
 2026-05-12 21:43 - read and test (classes)
+2026-05-12 21:58 - learning notes (errors)
