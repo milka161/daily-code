@@ -300,3 +300,4 @@
 2026-05-12 23:29 - learning notes (functions)
 2026-05-12 23:31 - fix a small bug (sets)
 2026-05-12 23:38 - small exercise (recursion)
+2026-05-13 09:45 - fix typo (regex)
