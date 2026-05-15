@@ -304,3 +304,4 @@
 2026-05-15 16:41 - daily practice (lists)
 2026-05-15 17:05 - try something new (lists)
 2026-05-15 17:17 - tiny tweak (regex)
+2026-05-15 17:18 - refactor a little (dicts)
