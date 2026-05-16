@@ -320,3 +320,4 @@
 2026-05-16 22:26 - add an example (math)
 2026-05-16 23:16 - learning notes (classes)
 2026-05-16 23:36 - refactor a little (recursion)
+2026-05-16 23:49 - small exercise (dicts)
