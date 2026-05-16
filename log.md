@@ -313,3 +313,4 @@
 2026-05-16 17:32 - tiny tweak (classes)
 2026-05-16 17:47 - fix a small bug (errors)
 2026-05-16 19:44 - fix a small bug (math)
+2026-05-16 20:13 - polish (math)
