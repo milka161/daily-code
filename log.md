@@ -311,3 +311,4 @@
 2026-05-15 21:12 - read and test (sorting)
 2026-05-16 17:27 - notes (strings)
 2026-05-16 17:32 - tiny tweak (classes)
+2026-05-16 17:47 - fix a small bug (errors)
