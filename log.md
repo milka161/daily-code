@@ -323,3 +323,4 @@
 2026-05-16 23:49 - small exercise (dicts)
 2026-05-17 16:14 - keep the streak going (search)
 2026-05-17 16:23 - play around (recursion)
+2026-05-17 16:54 - small exercise (lists)
