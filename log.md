@@ -330,3 +330,4 @@
 2026-05-18 15:23 - add an example (loops)
 2026-05-18 15:48 - polish (errors)
 2026-05-18 17:30 - read and test (classes)
+2026-05-18 18:49 - add an example (files)
