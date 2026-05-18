@@ -326,3 +326,4 @@
 2026-05-17 16:54 - small exercise (lists)
 2026-05-18 14:52 - refactor a little (sorting)
 2026-05-18 15:06 - read and test (recursion)
+2026-05-18 15:16 - polish (recursion)
