@@ -329,3 +329,4 @@
 2026-05-18 15:16 - polish (recursion)
 2026-05-18 15:23 - add an example (loops)
 2026-05-18 15:48 - polish (errors)
+2026-05-18 17:30 - read and test (classes)
