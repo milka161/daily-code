@@ -334,3 +334,4 @@
 2026-05-18 19:09 - fix typo (functions)
 2026-05-19 11:21 - read and test (errors)
 2026-05-19 13:47 - refactor a little (classes)
+2026-05-19 13:59 - small exercise (slicing)
