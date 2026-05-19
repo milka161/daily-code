@@ -333,3 +333,4 @@
 2026-05-18 18:49 - add an example (files)
 2026-05-18 19:09 - fix typo (functions)
 2026-05-19 11:21 - read and test (errors)
+2026-05-19 13:47 - refactor a little (classes)
