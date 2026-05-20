@@ -338,3 +338,4 @@
 2026-05-19 15:40 - daily practice (loops)
 2026-05-19 16:02 - play around (regex)
 2026-05-19 16:14 - fix typo (strings)
+2026-05-20 15:06 - add an example (errors)
