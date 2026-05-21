@@ -340,3 +340,4 @@
 2026-05-19 16:14 - fix typo (strings)
 2026-05-20 15:06 - add an example (errors)
 2026-05-20 17:20 - polish (classes)
+2026-05-21 14:49 - try something new (math)
