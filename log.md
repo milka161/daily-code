@@ -342,3 +342,4 @@
 2026-05-20 17:20 - polish (classes)
 2026-05-21 14:49 - try something new (math)
 2026-05-21 17:11 - polish (slicing)
+2026-05-23 11:01 - play around (dicts)
