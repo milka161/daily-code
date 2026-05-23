@@ -343,3 +343,4 @@
 2026-05-21 14:49 - try something new (math)
 2026-05-21 17:11 - polish (slicing)
 2026-05-23 11:01 - play around (dicts)
+2026-05-23 11:48 - try something new (functions)
