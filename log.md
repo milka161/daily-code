@@ -348,3 +348,4 @@
 2026-05-23 14:49 - tiny tweak (loops)
 2026-05-24 11:25 - refactor a little (math)
 2026-05-24 11:26 - refactor a little (loops)
+2026-05-24 14:29 - try something new (sets)
