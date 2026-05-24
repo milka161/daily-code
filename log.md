@@ -347,3 +347,4 @@
 2026-05-23 13:44 - fix a small bug (recursion)
 2026-05-23 14:49 - tiny tweak (loops)
 2026-05-24 11:25 - refactor a little (math)
+2026-05-24 11:26 - refactor a little (loops)
