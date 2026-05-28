@@ -353,3 +353,4 @@
 2026-05-27 17:55 - refactor a little (classes)
 2026-05-28 12:37 - a bit of cleanup (dicts)
 2026-05-28 12:39 - play around (dicts)
+2026-05-28 13:22 - learning notes (slicing)
