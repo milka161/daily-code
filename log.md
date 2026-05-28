@@ -354,3 +354,4 @@
 2026-05-28 12:37 - a bit of cleanup (dicts)
 2026-05-28 12:39 - play around (dicts)
 2026-05-28 13:22 - learning notes (slicing)
+2026-05-28 14:41 - small exercise (recursion)
