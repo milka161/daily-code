@@ -363,3 +363,4 @@
 2026-06-01 13:33 - learning notes (slicing)
 2026-06-01 15:44 - learning notes (errors)
 2026-06-03 16:29 - polish (dicts)
+2026-06-05 11:40 - tiny tweak (slicing)
