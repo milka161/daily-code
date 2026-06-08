@@ -368,3 +368,4 @@
 2026-06-07 11:24 - polish (errors)
 2026-06-07 11:27 - notes (errors)
 2026-06-08 13:12 - small exercise (recursion)
+2026-06-08 14:34 - small exercise (classes)
