@@ -369,3 +369,4 @@
 2026-06-07 11:27 - notes (errors)
 2026-06-08 13:12 - small exercise (recursion)
 2026-06-08 14:34 - small exercise (classes)
+2026-06-09 11:13 - learning notes (slicing)
