@@ -382,3 +382,4 @@
 2026-06-12 09:42 - refactor a little (search)
 2026-06-12 11:35 - fix typo (dicts)
 2026-06-12 12:12 - notes (files)
+2026-06-12 12:43 - tiny tweak (loops)
