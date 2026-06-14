@@ -386,3 +386,4 @@
 2026-06-13 15:14 - fix typo (classes)
 2026-06-13 17:37 - refactor a little (recursion)
 2026-06-14 10:29 - learning notes (functions)
+2026-06-14 11:12 - play around (sets)
