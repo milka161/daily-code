@@ -385,3 +385,4 @@
 2026-06-12 12:43 - tiny tweak (loops)
 2026-06-13 15:14 - fix typo (classes)
 2026-06-13 17:37 - refactor a little (recursion)
+2026-06-14 10:29 - learning notes (functions)
