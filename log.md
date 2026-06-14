@@ -387,3 +387,4 @@
 2026-06-13 17:37 - refactor a little (recursion)
 2026-06-14 10:29 - learning notes (functions)
 2026-06-14 11:12 - play around (sets)
+2026-06-14 11:19 - try something new (files)
