@@ -390,3 +390,4 @@
 2026-06-14 11:19 - try something new (files)
 2026-06-16 17:37 - tiny tweak (strings)
 2026-06-17 14:27 - small exercise (math)
+2026-06-17 14:48 - fix a small bug (slicing)
