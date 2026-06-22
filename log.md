@@ -394,3 +394,4 @@
 2026-06-17 16:06 - tiny tweak (lists)
 2026-06-20 15:37 - daily practice (errors)
 2026-06-22 17:24 - tiny tweak (errors)
+2026-06-22 19:30 - try something new (dicts)
