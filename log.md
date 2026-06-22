@@ -395,3 +395,4 @@
 2026-06-20 15:37 - daily practice (errors)
 2026-06-22 17:24 - tiny tweak (errors)
 2026-06-22 19:30 - try something new (dicts)
+2026-06-22 20:25 - a bit of cleanup (regex)
