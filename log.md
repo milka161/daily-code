@@ -397,3 +397,4 @@
 2026-06-22 19:30 - try something new (dicts)
 2026-06-22 20:25 - a bit of cleanup (regex)
 2026-06-22 20:55 - refactor a little (files)
+2026-06-22 21:20 - notes (regex)
