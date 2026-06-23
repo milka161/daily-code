@@ -398,3 +398,4 @@
 2026-06-22 20:25 - a bit of cleanup (regex)
 2026-06-22 20:55 - refactor a little (files)
 2026-06-22 21:20 - notes (regex)
+2026-06-23 20:36 - play around (recursion)
