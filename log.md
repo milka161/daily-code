@@ -400,3 +400,4 @@
 2026-06-22 21:20 - notes (regex)
 2026-06-23 20:36 - play around (recursion)
 2026-06-26 19:01 - fix typo (dicts)
+2026-06-26 21:25 - play around (sets)
