@@ -408,3 +408,4 @@
 2026-06-27 15:31 - refactor a little (recursion)
 2026-06-27 17:55 - refactor a little (recursion)
 2026-06-27 17:57 - play around (regex)
+2026-06-29 15:26 - a bit of cleanup (errors)
