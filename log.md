@@ -422,3 +422,4 @@
 2026-06-30 11:37 - learning notes (loops)
 2026-06-30 12:07 - small exercise (slicing)
 2026-06-30 12:36 - a bit of cleanup (regex)
+2026-06-30 14:05 - notes (recursion)
