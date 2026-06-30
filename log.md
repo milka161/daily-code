@@ -420,3 +420,4 @@
 2026-06-29 19:39 - keep the streak going (strings)
 2026-06-29 21:25 - fix typo (math)
 2026-06-30 11:37 - learning notes (loops)
+2026-06-30 12:07 - small exercise (slicing)
