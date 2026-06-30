@@ -421,3 +421,4 @@
 2026-06-29 21:25 - fix typo (math)
 2026-06-30 11:37 - learning notes (loops)
 2026-06-30 12:07 - small exercise (slicing)
+2026-06-30 12:36 - a bit of cleanup (regex)
