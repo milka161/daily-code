@@ -424,3 +424,4 @@
 2026-06-30 12:36 - a bit of cleanup (regex)
 2026-06-30 14:05 - notes (recursion)
 2026-06-30 14:21 - polish (math)
+2026-07-07 18:09 - polish (functions)
