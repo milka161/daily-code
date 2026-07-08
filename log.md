@@ -426,3 +426,4 @@
 2026-06-30 14:21 - polish (math)
 2026-07-07 18:09 - polish (functions)
 2026-07-08 16:00 - small exercise (slicing)
+2026-07-08 18:28 - add an example (classes)
