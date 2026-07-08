@@ -427,3 +427,4 @@
 2026-07-07 18:09 - polish (functions)
 2026-07-08 16:00 - small exercise (slicing)
 2026-07-08 18:28 - add an example (classes)
+2026-07-08 18:37 - keep the streak going (files)
