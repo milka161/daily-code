@@ -429,3 +429,4 @@
 2026-07-08 18:28 - add an example (classes)
 2026-07-08 18:37 - keep the streak going (files)
 2026-07-09 18:02 - polish (dicts)
+2026-07-09 20:13 - small exercise (lists)
