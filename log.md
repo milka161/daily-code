@@ -431,3 +431,4 @@
 2026-07-09 18:02 - polish (dicts)
 2026-07-09 20:13 - small exercise (lists)
 2026-07-09 20:21 - tiny tweak (errors)
+2026-07-09 21:21 - try something new (regex)
