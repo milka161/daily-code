@@ -428,3 +428,4 @@
 2026-07-08 16:00 - small exercise (slicing)
 2026-07-08 18:28 - add an example (classes)
 2026-07-08 18:37 - keep the streak going (files)
+2026-07-09 18:02 - polish (dicts)
