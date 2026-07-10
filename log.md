@@ -432,3 +432,4 @@
 2026-07-09 20:13 - small exercise (lists)
 2026-07-09 20:21 - tiny tweak (errors)
 2026-07-09 21:21 - try something new (regex)
+2026-07-10 11:32 - add an example (sets)
