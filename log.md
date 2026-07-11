@@ -446,3 +446,4 @@
 2026-07-11 12:13 - refactor a little (math)
 2026-07-11 12:43 - small exercise (recursion)
 2026-07-11 13:16 - notes (classes)
+2026-07-11 14:05 - learning notes (math)
