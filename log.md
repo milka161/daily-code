@@ -444,3 +444,4 @@
 2026-07-10 17:35 - daily practice (classes)
 2026-07-11 10:01 - tiny tweak (errors)
 2026-07-11 12:13 - refactor a little (math)
+2026-07-11 12:43 - small exercise (recursion)
