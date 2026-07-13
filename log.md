@@ -449,3 +449,4 @@
 2026-07-11 14:05 - learning notes (math)
 2026-07-12 16:08 - read and test (sets)
 2026-07-13 11:11 - learning notes (lists)
+2026-07-13 13:57 - notes (search)
