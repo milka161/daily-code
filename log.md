@@ -452,3 +452,4 @@
 2026-07-13 13:57 - notes (search)
 2026-07-15 12:50 - fix a small bug (search)
 2026-07-15 13:36 - learning notes (errors)
+2026-07-15 13:43 - add an example (math)
