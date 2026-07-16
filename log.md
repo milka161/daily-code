@@ -453,3 +453,4 @@
 2026-07-15 12:50 - fix a small bug (search)
 2026-07-15 13:36 - learning notes (errors)
 2026-07-15 13:43 - add an example (math)
+2026-07-16 11:39 - keep the streak going (sets)
