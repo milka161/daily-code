@@ -457,3 +457,4 @@
 2026-07-18 13:06 - polish (slicing)
 2026-07-18 13:50 - add an example (slicing)
 2026-07-18 15:04 - fix typo (classes)
+2026-07-18 15:20 - add an example (classes)
