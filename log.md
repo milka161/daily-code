@@ -455,3 +455,4 @@
 2026-07-15 13:43 - add an example (math)
 2026-07-16 11:39 - keep the streak going (sets)
 2026-07-18 13:06 - polish (slicing)
+2026-07-18 13:50 - add an example (slicing)
