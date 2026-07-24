@@ -462,3 +462,4 @@
 2026-07-21 12:17 - try something new (errors)
 2026-07-23 17:58 - tiny tweak (math)
 2026-07-23 19:14 - play around (classes)
+2026-07-24 12:50 - add an example (strings)
