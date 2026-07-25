@@ -463,3 +463,4 @@
 2026-07-23 17:58 - tiny tweak (math)
 2026-07-23 19:14 - play around (classes)
 2026-07-24 12:50 - add an example (strings)
+2026-07-25 14:56 - small exercise (dicts)
