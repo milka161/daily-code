@@ -473,3 +473,4 @@
 2026-07-27 12:48 - learning notes (slicing)
 2026-07-27 12:49 - polish (functions)
 2026-07-27 13:55 - fix typo (functions)
+2026-07-27 14:11 - fix a small bug (math)
