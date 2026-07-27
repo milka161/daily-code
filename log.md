@@ -471,3 +471,4 @@
 2026-07-27 12:05 - notes (classes)
 2026-07-27 12:06 - fix a small bug (dicts)
 2026-07-27 12:48 - learning notes (slicing)
+2026-07-27 12:49 - polish (functions)
