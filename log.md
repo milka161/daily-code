@@ -479,3 +479,4 @@
 2026-07-28 10:49 - refactor a little (sets)
 2026-07-28 11:34 - tiny tweak (sorting)
 2026-07-28 12:39 - learning notes (loops)
+2026-07-28 13:12 - play around (slicing)
