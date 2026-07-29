@@ -481,3 +481,4 @@
 2026-07-28 12:39 - learning notes (loops)
 2026-07-28 13:12 - play around (slicing)
 2026-07-29 13:16 - refactor a little (regex)
+2026-07-29 13:31 - tiny tweak (slicing)
