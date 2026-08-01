@@ -498,3 +498,4 @@
 2026-08-01 14:12 - fix typo (classes)
 2026-08-01 14:35 - fix typo (search)
 2026-08-01 15:00 - a bit of cleanup (functions)
+2026-08-01 15:01 - notes (slicing)
