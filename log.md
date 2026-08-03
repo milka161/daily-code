@@ -508,3 +508,4 @@
 2026-08-01 20:45 - add an example (errors)
 2026-08-03 11:06 - read and test (files)
 2026-08-03 11:27 - a bit of cleanup (strings)
+2026-08-03 12:34 - add an example (errors)
