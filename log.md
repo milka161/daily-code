@@ -510,3 +510,4 @@
 2026-08-03 11:27 - a bit of cleanup (strings)
 2026-08-03 12:34 - add an example (errors)
 2026-08-03 13:59 - small exercise (math)
+2026-08-03 15:40 - add an example (search)
