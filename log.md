@@ -506,3 +506,4 @@
 2026-08-01 18:25 - play around (classes)
 2026-08-01 20:06 - polish (lists)
 2026-08-01 20:45 - add an example (errors)
+2026-08-03 11:06 - read and test (files)
