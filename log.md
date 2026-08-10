@@ -515,3 +515,4 @@
 2026-08-10 14:42 - play around (classes)
 2026-08-10 17:03 - tiny tweak (strings)
 2026-08-10 17:08 - a bit of cleanup (regex)
+2026-08-10 17:49 - refactor a little (math)
