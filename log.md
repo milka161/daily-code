@@ -512,3 +512,4 @@
 2026-08-03 13:59 - small exercise (math)
 2026-08-03 15:40 - add an example (search)
 2026-08-09 09:00 - learning notes (loops)
+2026-08-10 14:42 - play around (classes)
