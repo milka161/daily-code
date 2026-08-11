@@ -518,3 +518,4 @@
 2026-08-10 17:49 - refactor a little (math)
 2026-08-10 18:45 - try something new (regex)
 2026-08-10 19:52 - fix typo (errors)
+2026-08-11 15:37 - add an example (classes)
