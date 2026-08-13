@@ -520,3 +520,4 @@
 2026-08-10 19:52 - fix typo (errors)
 2026-08-11 15:37 - add an example (classes)
 2026-08-13 09:53 - add an example (sets)
+2026-08-13 11:22 - a bit of cleanup (errors)
