@@ -523,3 +523,4 @@
 2026-08-13 11:22 - a bit of cleanup (errors)
 2026-08-14 14:11 - fix typo (search)
 2026-08-15 19:23 - fix a small bug (recursion)
+2026-08-15 21:01 - refactor a little (dicts)
