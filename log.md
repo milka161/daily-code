@@ -532,3 +532,4 @@
 2026-08-18 12:52 - refactor a little (regex)
 2026-08-18 14:52 - fix a small bug (slicing)
 2026-08-19 12:42 - fix typo (strings)
+2026-08-23 14:49 - polish (lists)
