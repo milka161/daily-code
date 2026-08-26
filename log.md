@@ -534,3 +534,4 @@
 2026-08-19 12:42 - fix typo (strings)
 2026-08-23 14:49 - polish (lists)
 2026-08-23 14:54 - refactor a little (dicts)
+2026-08-26 14:18 - learning notes (functions)
