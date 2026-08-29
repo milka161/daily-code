@@ -549,3 +549,4 @@
 2026-08-27 19:46 - daily practice (lists)
 2026-08-29 17:23 - learning notes (loops)
 2026-08-29 17:35 - small exercise (lists)
+2026-08-29 17:40 - a bit of cleanup (files)
