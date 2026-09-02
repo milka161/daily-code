@@ -552,3 +552,4 @@
 2026-08-29 17:40 - a bit of cleanup (files)
 2026-08-29 17:46 - small exercise (lists)
 2026-08-31 18:22 - add an example (recursion)
+2026-09-02 11:51 - read and test (lists)
