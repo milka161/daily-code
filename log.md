@@ -554,3 +554,4 @@
 2026-08-31 18:22 - add an example (recursion)
 2026-09-02 11:51 - read and test (lists)
 2026-09-03 14:39 - add an example (sorting)
+2026-09-03 16:03 - keep the streak going (loops)
