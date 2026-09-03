@@ -556,3 +556,4 @@
 2026-09-03 14:39 - add an example (sorting)
 2026-09-03 16:03 - keep the streak going (loops)
 2026-09-03 16:17 - fix typo (functions)
+2026-09-03 17:21 - refactor a little (regex)
