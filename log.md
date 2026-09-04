@@ -560,3 +560,4 @@
 2026-09-03 18:55 - try something new (errors)
 2026-09-03 19:50 - try something new (loops)
 2026-09-04 14:55 - play around (sets)
+2026-09-04 15:07 - small exercise (files)
