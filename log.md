@@ -559,3 +559,4 @@
 2026-09-03 17:21 - refactor a little (regex)
 2026-09-03 18:55 - try something new (errors)
 2026-09-03 19:50 - try something new (loops)
+2026-09-04 14:55 - play around (sets)
