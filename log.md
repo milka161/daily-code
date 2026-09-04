@@ -561,3 +561,4 @@
 2026-09-03 19:50 - try something new (loops)
 2026-09-04 14:55 - play around (sets)
 2026-09-04 15:07 - small exercise (files)
+2026-09-04 16:28 - read and test (dicts)
