@@ -563,3 +563,4 @@
 2026-09-04 15:07 - small exercise (files)
 2026-09-04 16:28 - read and test (dicts)
 2026-09-04 16:39 - daily practice (slicing)
+2026-09-05 18:41 - a bit of cleanup (sets)
