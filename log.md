@@ -573,3 +573,4 @@
 2026-09-10 16:45 - polish (regex)
 2026-09-11 15:20 - polish (loops)
 2026-09-11 17:23 - learning notes (files)
+2026-09-12 10:57 - tiny tweak (lists)
