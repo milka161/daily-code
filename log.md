@@ -578,3 +578,4 @@
 2026-09-12 13:23 - fix typo (strings)
 2026-09-12 13:43 - small exercise (regex)
 2026-09-13 15:25 - read and test (recursion)
+2026-09-14 13:58 - fix a small bug (sorting)
