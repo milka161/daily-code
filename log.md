@@ -587,3 +587,4 @@
 2026-09-16 14:49 - learning notes (sets)
 2026-09-16 16:48 - refactor a little (recursion)
 2026-09-17 13:02 - add an example (classes)
+2026-09-17 13:31 - daily practice (sorting)
