@@ -589,3 +589,4 @@
 2026-09-17 13:02 - add an example (classes)
 2026-09-17 13:31 - daily practice (sorting)
 2026-09-17 13:49 - fix typo (classes)
+2026-09-17 14:49 - refactor a little (recursion)
