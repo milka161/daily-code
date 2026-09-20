@@ -598,3 +598,4 @@
 2026-09-20 17:42 - fix a small bug (loops)
 2026-09-20 18:26 - play around (lists)
 2026-09-20 18:38 - polish (files)
+2026-09-20 19:16 - notes (classes)
