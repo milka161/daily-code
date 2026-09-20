@@ -596,3 +596,4 @@
 2026-09-17 18:32 - learning notes (sorting)
 2026-09-19 16:04 - small exercise (recursion)
 2026-09-20 17:42 - fix a small bug (loops)
+2026-09-20 18:26 - play around (lists)
