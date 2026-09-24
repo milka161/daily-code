@@ -609,3 +609,4 @@
 2026-09-24 13:03 - keep the streak going (loops)
 2026-09-24 13:06 - fix a small bug (slicing)
 2026-09-24 13:25 - try something new (errors)
+2026-09-24 16:52 - add an example (files)
