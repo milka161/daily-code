@@ -610,3 +610,4 @@
 2026-09-24 13:06 - fix a small bug (slicing)
 2026-09-24 13:25 - try something new (errors)
 2026-09-24 16:52 - add an example (files)
+2026-09-26 13:21 - add an example (sets)
