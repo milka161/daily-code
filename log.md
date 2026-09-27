@@ -614,3 +614,4 @@
 2026-09-26 15:58 - play around (functions)
 2026-09-27 17:11 - notes (classes)
 2026-09-27 17:12 - fix a small bug (strings)
+2026-09-27 19:57 - refactor a little (functions)
