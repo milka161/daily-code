@@ -616,3 +616,4 @@
 2026-09-27 17:12 - fix a small bug (strings)
 2026-09-27 19:57 - refactor a little (functions)
 2026-09-28 14:00 - add an example (lists)
+2026-09-28 17:01 - read and test (errors)
