@@ -619,3 +619,4 @@
 2026-09-28 17:01 - read and test (errors)
 2026-09-29 11:18 - refactor a little (recursion)
 2026-09-29 13:09 - add an example (classes)
+2026-09-29 13:32 - add an example (classes)
