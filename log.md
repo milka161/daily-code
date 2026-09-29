@@ -621,3 +621,4 @@
 2026-09-29 13:09 - add an example (classes)
 2026-09-29 13:32 - add an example (classes)
 2026-09-29 15:00 - notes (errors)
+2026-09-29 15:48 - add an example (math)
