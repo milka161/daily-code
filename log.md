@@ -622,3 +622,4 @@
 2026-09-29 13:32 - add an example (classes)
 2026-09-29 15:00 - notes (errors)
 2026-09-29 15:48 - add an example (math)
+2026-10-01 13:03 - fix typo (regex)
