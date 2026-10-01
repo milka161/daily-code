@@ -623,3 +623,4 @@
 2026-09-29 15:00 - notes (errors)
 2026-09-29 15:48 - add an example (math)
 2026-10-01 13:03 - fix typo (regex)
+2026-10-01 14:28 - notes (lists)
