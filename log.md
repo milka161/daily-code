@@ -627,3 +627,4 @@
 2026-10-01 15:42 - refactor a little (classes)
 2026-10-02 13:29 - small exercise (loops)
 2026-10-02 13:48 - polish (errors)
+2026-10-02 14:29 - polish (search)
