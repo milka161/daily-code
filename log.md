@@ -625,3 +625,4 @@
 2026-10-01 13:03 - fix typo (regex)
 2026-10-01 14:28 - notes (lists)
 2026-10-01 15:42 - refactor a little (classes)
+2026-10-02 13:29 - small exercise (loops)
