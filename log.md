@@ -638,3 +638,4 @@
 2026-10-03 16:07 - fix typo (math)
 2026-10-03 19:03 - fix a small bug (math)
 2026-10-03 19:52 - tiny tweak (slicing)
+2026-10-03 21:35 - fix a small bug (sets)
