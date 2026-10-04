@@ -643,3 +643,4 @@
 2026-10-04 11:50 - add an example (functions)
 2026-10-04 13:08 - a bit of cleanup (slicing)
 2026-10-04 13:23 - keep the streak going (lists)
+2026-10-04 14:56 - fix a small bug (loops)
