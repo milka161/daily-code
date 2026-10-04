@@ -640,3 +640,4 @@
 2026-10-03 19:52 - tiny tweak (slicing)
 2026-10-03 21:35 - fix a small bug (sets)
 2026-10-03 21:41 - small exercise (dicts)
+2026-10-04 11:50 - add an example (functions)
