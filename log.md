@@ -647,3 +647,4 @@
 2026-10-05 14:01 - add an example (dicts)
 2026-10-05 14:18 - a bit of cleanup (recursion)
 2026-10-05 14:28 - fix a small bug (sorting)
+2026-10-05 16:55 - play around (lists)
