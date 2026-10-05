@@ -645,3 +645,4 @@
 2026-10-04 13:23 - keep the streak going (lists)
 2026-10-04 14:56 - fix a small bug (loops)
 2026-10-05 14:01 - add an example (dicts)
+2026-10-05 14:18 - a bit of cleanup (recursion)
