@@ -650,3 +650,4 @@
 2026-10-05 16:55 - play around (lists)
 2026-10-06 10:03 - read and test (slicing)
 2026-10-06 12:36 - play around (loops)
+2026-10-06 13:04 - a bit of cleanup (errors)
