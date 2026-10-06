@@ -648,3 +648,4 @@
 2026-10-05 14:18 - a bit of cleanup (recursion)
 2026-10-05 14:28 - fix a small bug (sorting)
 2026-10-05 16:55 - play around (lists)
+2026-10-06 10:03 - read and test (slicing)
