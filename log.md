@@ -653,3 +653,4 @@
 2026-10-06 13:04 - a bit of cleanup (errors)
 2026-10-06 14:55 - add an example (strings)
 2026-10-06 15:15 - refactor a little (loops)
+2026-10-06 15:22 - polish (sets)
