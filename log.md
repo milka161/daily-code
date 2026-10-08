@@ -660,3 +660,4 @@
 2026-10-07 12:40 - daily practice (loops)
 2026-10-07 14:33 - tiny tweak (lists)
 2026-10-08 13:25 - tiny tweak (files)
+2026-10-08 16:59 - polish (loops)
