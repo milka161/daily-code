@@ -659,3 +659,4 @@
 2026-10-07 12:03 - a bit of cleanup (sets)
 2026-10-07 12:40 - daily practice (loops)
 2026-10-07 14:33 - tiny tweak (lists)
+2026-10-08 13:25 - tiny tweak (files)
