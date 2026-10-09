@@ -664,3 +664,4 @@
 2026-10-09 18:11 - read and test (search)
 2026-10-09 19:34 - small exercise (strings)
 2026-10-09 19:39 - add an example (sorting)
+2026-10-09 19:49 - notes (math)
