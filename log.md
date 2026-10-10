@@ -665,3 +665,4 @@
 2026-10-09 19:34 - small exercise (strings)
 2026-10-09 19:39 - add an example (sorting)
 2026-10-09 19:49 - notes (math)
+2026-10-10 13:18 - fix typo (regex)
