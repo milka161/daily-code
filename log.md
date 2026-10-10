@@ -671,3 +671,4 @@
 2026-10-10 14:08 - small exercise (errors)
 2026-10-10 15:23 - small exercise (slicing)
 2026-10-10 15:31 - refactor a little (lists)
+2026-10-10 15:32 - small exercise (search)
