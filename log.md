@@ -667,3 +667,4 @@
 2026-10-09 19:49 - notes (math)
 2026-10-10 13:18 - fix typo (regex)
 2026-10-10 13:36 - notes (loops)
+2026-10-10 13:42 - refactor a little (lists)
