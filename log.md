@@ -678,3 +678,4 @@
 2026-10-10 17:07 - small exercise (regex)
 2026-10-10 17:11 - polish (classes)
 2026-10-10 17:23 - polish (lists)
+2026-10-11 11:49 - fix a small bug (sorting)
