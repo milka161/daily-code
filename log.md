@@ -684,3 +684,4 @@
 2026-10-11 12:51 - refactor a little (loops)
 2026-10-11 15:14 - daily practice (slicing)
 2026-10-13 10:05 - fix a small bug (slicing)
+2026-10-13 11:25 - add an example (classes)
