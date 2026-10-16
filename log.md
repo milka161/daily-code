@@ -692,3 +692,4 @@
 2026-10-14 19:31 - notes (functions)
 2026-10-14 19:34 - play around (strings)
 2026-10-15 16:50 - tiny tweak (strings)
+2026-10-16 13:01 - play around (regex)
