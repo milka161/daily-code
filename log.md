@@ -694,3 +694,4 @@
 2026-10-15 16:50 - tiny tweak (strings)
 2026-10-16 13:01 - play around (regex)
 2026-10-18 17:53 - read and test (slicing)
+2026-10-18 18:08 - refactor a little (lists)
