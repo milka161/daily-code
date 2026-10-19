@@ -700,3 +700,4 @@
 2026-10-18 20:59 - a bit of cleanup (strings)
 2026-10-19 14:28 - play around (errors)
 2026-10-19 14:45 - learning notes (slicing)
+2026-10-19 15:06 - add an example (regex)
