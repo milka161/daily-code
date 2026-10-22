@@ -703,3 +703,4 @@
 2026-10-19 15:06 - add an example (regex)
 2026-10-20 15:42 - fix a small bug (search)
 2026-10-20 16:37 - fix a small bug (sets)
+2026-10-22 16:26 - try something new (errors)
