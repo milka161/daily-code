@@ -709,3 +709,4 @@
 2026-10-22 20:59 - polish (recursion)
 2026-10-27 11:12 - refactor a little (lists)
 2026-10-27 11:13 - refactor a little (lists)
+2026-10-27 11:59 - tiny tweak (strings)
