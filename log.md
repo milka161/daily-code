@@ -707,3 +707,4 @@
 2026-10-22 18:59 - play around (strings)
 2026-10-22 20:52 - play around (errors)
 2026-10-22 20:59 - polish (recursion)
+2026-10-27 11:12 - refactor a little (lists)
