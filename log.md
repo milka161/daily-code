@@ -711,3 +711,4 @@
 2026-10-27 11:13 - refactor a little (lists)
 2026-10-27 11:59 - tiny tweak (strings)
 2026-10-27 13:53 - polish (math)
+2026-10-29 15:22 - play around (errors)
