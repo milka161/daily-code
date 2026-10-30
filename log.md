@@ -717,3 +717,4 @@
 2026-10-30 15:15 - daily practice (classes)
 2026-10-30 15:57 - polish (search)
 2026-10-30 16:24 - a bit of cleanup (errors)
+2026-10-30 17:21 - learning notes (dicts)
