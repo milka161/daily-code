@@ -726,3 +726,4 @@
 2026-11-02 14:09 - fix typo (math)
 2026-11-02 14:28 - fix a small bug (errors)
 2026-11-02 14:44 - keep the streak going (files)
+2026-11-02 16:22 - learning notes (sets)
