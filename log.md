@@ -722,3 +722,4 @@
 2026-10-30 20:38 - play around (errors)
 2026-11-02 11:05 - learning notes (regex)
 2026-11-02 12:05 - fix a small bug (classes)
+2026-11-02 12:08 - learning notes (functions)
