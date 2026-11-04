@@ -729,3 +729,4 @@
 2026-11-02 16:22 - learning notes (sets)
 2026-11-03 14:27 - fix typo (search)
 2026-11-04 16:35 - try something new (search)
+2026-11-04 18:53 - try something new (regex)
