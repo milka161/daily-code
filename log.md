@@ -732,3 +732,4 @@
 2026-11-04 18:53 - try something new (regex)
 2026-11-04 20:20 - fix a small bug (slicing)
 2026-11-05 12:08 - learning notes (lists)
+2026-11-05 14:21 - add an example (slicing)
