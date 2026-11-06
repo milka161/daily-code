@@ -733,3 +733,4 @@
 2026-11-04 20:20 - fix a small bug (slicing)
 2026-11-05 12:08 - learning notes (lists)
 2026-11-05 14:21 - add an example (slicing)
+2026-11-06 17:26 - polish (regex)
