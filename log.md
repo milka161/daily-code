@@ -737,3 +737,4 @@
 2026-11-06 18:11 - refactor a little (sorting)
 2026-11-06 18:39 - fix typo (sets)
 2026-11-07 11:17 - fix a small bug (classes)
+2026-11-07 11:51 - notes (regex)
