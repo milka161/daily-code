@@ -743,3 +743,4 @@
 2026-11-10 10:26 - a bit of cleanup (strings)
 2026-11-10 11:19 - fix a small bug (math)
 2026-11-13 11:12 - a bit of cleanup (functions)
+2026-11-14 10:38 - read and test (sets)
