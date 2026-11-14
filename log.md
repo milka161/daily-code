@@ -756,3 +756,4 @@
 2026-11-14 16:27 - fix typo (strings)
 2026-11-14 17:22 - add an example (sorting)
 2026-11-14 17:30 - play around (sets)
+2026-11-14 17:36 - add an example (classes)
