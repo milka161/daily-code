@@ -750,3 +750,4 @@
 2026-11-14 13:15 - polish (math)
 2026-11-14 13:39 - fix a small bug (slicing)
 2026-11-14 14:15 - a bit of cleanup (strings)
+2026-11-14 14:28 - add an example (classes)
