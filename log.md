@@ -745,3 +745,4 @@
 2026-11-13 11:12 - a bit of cleanup (functions)
 2026-11-14 10:38 - read and test (sets)
 2026-11-14 10:43 - a bit of cleanup (recursion)
+2026-11-14 11:19 - read and test (classes)
