@@ -746,3 +746,4 @@
 2026-11-14 10:38 - read and test (sets)
 2026-11-14 10:43 - a bit of cleanup (recursion)
 2026-11-14 11:19 - read and test (classes)
+2026-11-14 13:12 - read and test (loops)
