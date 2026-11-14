@@ -748,3 +748,4 @@
 2026-11-14 11:19 - read and test (classes)
 2026-11-14 13:12 - read and test (loops)
 2026-11-14 13:15 - polish (math)
+2026-11-14 13:39 - fix a small bug (slicing)
