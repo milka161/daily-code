@@ -760,3 +760,4 @@
 2026-11-14 17:58 - fix typo (functions)
 2026-11-14 18:27 - learning notes (slicing)
 2026-11-14 18:28 - try something new (files)
+2026-11-15 12:28 - learning notes (lists)
