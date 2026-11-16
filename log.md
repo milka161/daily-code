@@ -762,3 +762,4 @@
 2026-11-14 18:28 - try something new (files)
 2026-11-15 12:28 - learning notes (lists)
 2026-11-15 15:00 - fix a small bug (slicing)
+2026-11-16 12:33 - fix typo (recursion)
