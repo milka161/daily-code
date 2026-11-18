@@ -778,3 +778,4 @@
 2026-11-18 19:00 - fix typo (functions)
 2026-11-18 19:03 - polish (lists)
 2026-11-18 19:52 - read and test (lists)
+2026-11-18 19:53 - add an example (dicts)
