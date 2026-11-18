@@ -767,3 +767,4 @@
 2026-11-18 12:06 - fix a small bug (errors)
 2026-11-18 12:41 - keep the streak going (sorting)
 2026-11-18 12:48 - fix a small bug (functions)
+2026-11-18 13:01 - refactor a little (slicing)
