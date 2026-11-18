@@ -770,3 +770,4 @@
 2026-11-18 13:01 - refactor a little (slicing)
 2026-11-18 14:45 - keep the streak going (loops)
 2026-11-18 15:20 - notes (math)
+2026-11-18 15:50 - fix typo (sets)
