@@ -781,3 +781,4 @@
 2026-11-18 19:53 - add an example (dicts)
 2026-11-18 20:34 - add an example (lists)
 2026-11-18 20:42 - learning notes (strings)
+2026-11-21 12:56 - tiny tweak (errors)
