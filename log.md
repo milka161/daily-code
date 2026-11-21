@@ -786,3 +786,4 @@
 2026-11-21 14:36 - learning notes (search)
 2026-11-21 14:51 - tiny tweak (classes)
 2026-11-21 15:00 - fix typo (recursion)
+2026-11-21 15:25 - learning notes (dicts)
