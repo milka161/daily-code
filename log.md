@@ -783,3 +783,4 @@
 2026-11-18 20:42 - learning notes (strings)
 2026-11-21 12:56 - tiny tweak (errors)
 2026-11-21 14:06 - small exercise (sorting)
+2026-11-21 14:36 - learning notes (search)
