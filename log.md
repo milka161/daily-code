@@ -784,3 +784,4 @@
 2026-11-21 12:56 - tiny tweak (errors)
 2026-11-21 14:06 - small exercise (sorting)
 2026-11-21 14:36 - learning notes (search)
+2026-11-21 14:51 - tiny tweak (classes)
