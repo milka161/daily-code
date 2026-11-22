@@ -789,3 +789,4 @@
 2026-11-21 15:25 - learning notes (dicts)
 2026-11-21 15:30 - small exercise (sorting)
 2026-11-22 15:46 - learning notes (loops)
+2026-11-22 16:43 - play around (loops)
