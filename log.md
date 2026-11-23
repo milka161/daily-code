@@ -792,3 +792,4 @@
 2026-11-22 16:43 - play around (loops)
 2026-11-22 17:23 - refactor a little (sorting)
 2026-11-23 12:16 - play around (dicts)
+2026-11-23 15:10 - learning notes (slicing)
