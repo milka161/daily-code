@@ -794,3 +794,4 @@
 2026-11-23 12:16 - play around (dicts)
 2026-11-23 15:10 - learning notes (slicing)
 2026-12-02 11:04 - refactor a little (recursion)
+2026-12-02 12:31 - refactor a little (functions)
