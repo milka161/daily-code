@@ -797,3 +797,4 @@
 2026-12-02 12:31 - refactor a little (functions)
 2026-12-03 10:09 - tiny tweak (lists)
 2026-12-03 10:49 - small exercise (recursion)
+2026-12-03 11:23 - read and test (loops)
