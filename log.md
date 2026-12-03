@@ -800,3 +800,4 @@
 2026-12-03 11:23 - read and test (loops)
 2026-12-03 13:03 - fix a small bug (sets)
 2026-12-03 13:37 - play around (strings)
+2026-12-03 13:41 - play around (recursion)
