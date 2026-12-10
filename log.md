@@ -804,3 +804,4 @@
 2026-12-03 14:18 - tiny tweak (sets)
 2026-12-05 10:16 - notes (regex)
 2026-12-06 15:38 - refactor a little (search)
+2026-12-10 17:46 - small exercise (dicts)
