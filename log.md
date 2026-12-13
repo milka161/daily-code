@@ -809,3 +809,4 @@
 2026-12-12 15:48 - daily practice (dicts)
 2026-12-12 17:15 - play around (regex)
 2026-12-12 18:20 - play around (errors)
+2026-12-13 13:23 - a bit of cleanup (errors)
