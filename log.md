@@ -815,3 +815,4 @@
 2026-12-16 18:39 - small exercise (regex)
 2026-12-17 11:37 - fix typo (lists)
 2026-12-17 13:15 - a bit of cleanup (slicing)
+2026-12-17 14:45 - read and test (loops)
