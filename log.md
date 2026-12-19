@@ -817,3 +817,4 @@
 2026-12-17 13:15 - a bit of cleanup (slicing)
 2026-12-17 14:45 - read and test (loops)
 2026-12-18 18:09 - a bit of cleanup (regex)
+2026-12-19 13:02 - try something new (errors)
