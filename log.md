@@ -819,3 +819,4 @@
 2026-12-18 18:09 - a bit of cleanup (regex)
 2026-12-19 13:02 - try something new (errors)
 2026-12-19 13:05 - small exercise (recursion)
+2026-12-19 13:37 - play around (sets)
