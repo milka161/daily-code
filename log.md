@@ -821,3 +821,4 @@
 2026-12-19 13:05 - small exercise (recursion)
 2026-12-19 13:37 - play around (sets)
 2026-12-19 14:51 - polish (recursion)
+2026-12-19 15:44 - tiny tweak (lists)
