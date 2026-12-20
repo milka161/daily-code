@@ -835,3 +835,4 @@
 2026-12-20 20:15 - fix typo (lists)
 2026-12-20 20:39 - refactor a little (recursion)
 2026-12-20 21:32 - small exercise (loops)
+2026-12-20 21:46 - read and test (loops)
