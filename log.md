@@ -837,3 +837,4 @@
 2026-12-20 21:32 - small exercise (loops)
 2026-12-20 21:46 - read and test (loops)
 2026-12-20 22:22 - fix typo (loops)
+2026-12-20 22:53 - refactor a little (sorting)
