@@ -832,3 +832,4 @@
 2026-12-20 19:05 - learning notes (dicts)
 2026-12-20 19:15 - small exercise (regex)
 2026-12-20 20:07 - keep the streak going (errors)
+2026-12-20 20:15 - fix typo (lists)
