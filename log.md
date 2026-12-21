@@ -840,3 +840,4 @@
 2026-12-20 22:53 - refactor a little (sorting)
 2026-12-21 15:06 - learning notes (search)
 2026-12-21 15:29 - daily practice (search)
+2026-12-21 15:44 - a bit of cleanup (lists)
