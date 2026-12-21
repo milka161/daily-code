@@ -838,3 +838,4 @@
 2026-12-20 21:46 - read and test (loops)
 2026-12-20 22:22 - fix typo (loops)
 2026-12-20 22:53 - refactor a little (sorting)
+2026-12-21 15:06 - learning notes (search)
