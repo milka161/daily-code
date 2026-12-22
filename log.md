@@ -855,3 +855,4 @@
 2026-12-22 15:25 - daily practice (math)
 2026-12-22 15:56 - fix typo (classes)
 2026-12-22 18:32 - small exercise (lists)
+2026-12-22 18:41 - tiny tweak (slicing)
