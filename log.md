@@ -844,3 +844,4 @@
 2026-12-21 17:38 - fix typo (strings)
 2026-12-21 17:39 - keep the streak going (classes)
 2026-12-21 17:53 - daily practice (math)
+2026-12-22 11:13 - add an example (search)
