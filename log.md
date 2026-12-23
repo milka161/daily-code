@@ -859,3 +859,4 @@
 2026-12-23 09:28 - add an example (dicts)
 2026-12-23 09:30 - add an example (regex)
 2026-12-23 10:23 - play around (errors)
+2026-12-23 10:37 - a bit of cleanup (functions)
