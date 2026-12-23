@@ -867,3 +867,4 @@
 2026-12-23 15:02 - a bit of cleanup (errors)
 2026-12-23 15:53 - polish (math)
 2026-12-23 16:05 - learning notes (files)
+2026-12-23 17:32 - play around (regex)
