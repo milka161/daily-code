@@ -866,3 +866,4 @@
 2026-12-23 13:29 - read and test (sets)
 2026-12-23 15:02 - a bit of cleanup (errors)
 2026-12-23 15:53 - polish (math)
+2026-12-23 16:05 - learning notes (files)
