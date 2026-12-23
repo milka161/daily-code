@@ -865,3 +865,4 @@
 2026-12-23 11:15 - small exercise (search)
 2026-12-23 13:29 - read and test (sets)
 2026-12-23 15:02 - a bit of cleanup (errors)
+2026-12-23 15:53 - polish (math)
