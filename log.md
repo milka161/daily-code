@@ -879,3 +879,4 @@
 2026-12-26 17:23 - refactor a little (functions)
 2026-12-26 17:34 - learning notes (loops)
 2026-12-26 18:38 - small exercise (classes)
+2026-12-27 12:33 - add an example (dicts)
