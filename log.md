@@ -887,3 +887,4 @@
 2026-12-27 15:45 - notes (classes)
 2026-12-27 16:25 - keep the streak going (strings)
 2026-12-27 16:39 - tiny tweak (errors)
+2026-12-27 17:29 - small exercise (dicts)
