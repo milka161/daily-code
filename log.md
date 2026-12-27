@@ -881,3 +881,4 @@
 2026-12-26 18:38 - small exercise (classes)
 2026-12-27 12:33 - add an example (dicts)
 2026-12-27 12:47 - learning notes (regex)
+2026-12-27 13:25 - notes (lists)
