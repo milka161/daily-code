@@ -888,3 +888,4 @@
 2026-12-27 16:25 - keep the streak going (strings)
 2026-12-27 16:39 - tiny tweak (errors)
 2026-12-27 17:29 - small exercise (dicts)
+2026-12-27 17:56 - fix a small bug (slicing)
