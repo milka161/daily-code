@@ -890,3 +890,4 @@
 2026-12-27 17:29 - small exercise (dicts)
 2026-12-27 17:56 - fix a small bug (slicing)
 2026-12-27 19:51 - add an example (sorting)
+2026-12-27 20:12 - polish (slicing)
