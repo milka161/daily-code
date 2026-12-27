@@ -894,3 +894,4 @@
 2026-12-27 20:34 - add an example (recursion)
 2026-12-27 20:57 - keep the streak going (classes)
 2026-12-27 21:15 - small exercise (files)
+2026-12-27 21:24 - notes (search)
