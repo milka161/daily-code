@@ -889,3 +889,4 @@
 2026-12-27 16:39 - tiny tweak (errors)
 2026-12-27 17:29 - small exercise (dicts)
 2026-12-27 17:56 - fix a small bug (slicing)
+2026-12-27 19:51 - add an example (sorting)
