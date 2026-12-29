@@ -902,3 +902,4 @@
 2026-12-27 22:15 - notes (search)
 2026-12-27 22:44 - small exercise (regex)
 2026-12-29 13:00 - fix a small bug (errors)
+2026-12-29 13:56 - polish (classes)
