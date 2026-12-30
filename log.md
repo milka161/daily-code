@@ -918,3 +918,4 @@
 2026-12-30 11:31 - tiny tweak (sets)
 2026-12-30 11:35 - refactor a little (loops)
 2026-12-30 12:16 - tiny tweak (math)
+2026-12-30 13:01 - a bit of cleanup (regex)
